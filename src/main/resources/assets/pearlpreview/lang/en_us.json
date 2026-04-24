@@ -1,0 +1,15 @@
+{
+  "key.categories.pearlpreview.controls": "Pearl Preview",
+  "key.pearlpreview.toggle": "Toggle Pearl Prediction",
+  "screen.pearlpreview.title": "Pearl Preview",
+  "screen.pearlpreview.open": "Pearl Preview",
+  "screen.pearlpreview.enabled": "Prediction: %s",
+  "screen.pearlpreview.on": "On",
+  "screen.pearlpreview.off": "Off",
+  "screen.pearlpreview.change_key": "Toggle Key: %s",
+  "screen.pearlpreview.waiting_key": "Press a key or mouse button",
+  "screen.pearlpreview.key_hint": "Choose the key used to toggle pearl prediction.",
+  "screen.pearlpreview.waiting_hint": "Press Esc to cancel, Backspace/Delete to clear.",
+  "message.pearlpreview.enabled": "Pearl Preview enabled",
+  "message.pearlpreview.disabled": "Pearl Preview disabled"
+}

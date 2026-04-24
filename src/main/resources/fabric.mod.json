@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "pearlpreview",
+	"version": "${version}",
+	"name": "Pearl Preview",
+	"description": "Shows a predicted ender pearl trajectory and landing point.",
+	"authors": [
+		"Sen Guan"
+	],
+	"contact": {},
+	"license": "CC0-1.0",
+	"icon": "assets/pearlpreview/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.sen.pearlpreview.PearlPreview"
+		],
+		"client": [
+			"com.sen.pearlpreview.PearlPreviewClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
